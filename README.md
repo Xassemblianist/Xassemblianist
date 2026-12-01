@@ -1,15 +1,12 @@
-### Hi, I'm Ömer Kaan Yılmaz
+### Ömer Kaan Yılmaz
 
-I build GPU ports of weather models whose results are **bit-identical** to the original Fortran models: every
-variable, every output time, tolerance 0.
+I work on C++ ports of weather models for CPUs and NVIDIA GPUs.
 
-- **[CPPWRF](https://github.com/Xassemblianist/CPPWRF)**: C++20/CUDA port of WRF-ARW 4.8.0. FP64 matches WRF real\*8 and
-  the FP32 identity build matches WRF's default real\*4 build, on the CPU and on NVIDIA GPUs. Site:
-  [cppwrf.org](https://cppwrf.org).
-- **[CPPMPAS](https://github.com/Xassemblianist/CPPMPAS)**: the same approach for MPAS-Atmosphere 8.4.2.
-- **[devlibm](https://github.com/Xassemblianist/devlibm)**: glibc 2.41 libm/libmvec results, bit for bit, on CUDA GPUs.
+- **[CPPWRF](https://github.com/Xassemblianist/CPPWRF)** ports WRF-ARW 4.8.0. On verified configurations, CPU and CUDA FP64 are bit-identical to WRF real*8, and the FP32 identity builds are bit-identical to WRF real*4. The [verification page](https://cppwrf.org/verification.html) documents the reference builds and cases.
+- **[CPPMPAS](https://github.com/Xassemblianist/CPPMPAS)** ports MPAS-Atmosphere 8.4.2 in FP64 only. Its CPU and CUDA results are bit-identical to the single-rank Fortran reference on verified configurations.
+- **[devlibm](https://github.com/Xassemblianist/devlibm)** reproduces selected glibc 2.41 libm and libmvec results on the host and on CUDA.
 
-The comparison against the original models has also found bugs in WRF itself, submitted upstream with fixes.
+Comparing against the original models also turned up bugs in WRF itself, submitted upstream with fixes.
 Developed with help from AI coding assistants.
 
-If this work is useful to you, you can [sponsor it](https://github.com/sponsors/Xassemblianist).
+[Contact](mailto:omer@cppwrf.org) · [Sponsor](https://github.com/sponsors/Xassemblianist)
